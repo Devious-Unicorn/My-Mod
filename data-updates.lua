@@ -65,4 +65,30 @@ local express_loader_tech = {
 	order = "c-a"
 }
 
-data:extend { loader_tech, fast_loader_tech, express_loader_tech }
+local turbo_loader_tech = {
+	type = "technology",
+	name = "turbo-loader-tech",
+	icon = "__My-Mod__/graphics/icon/turbo-loader.png",
+	prerequisites = { "logistics", "logistics-2", "loader-tech", "steel-processing", "lubricant", "fast-loader-tech", "logistics-3", "automation-3", "foundry", "turbo-transport-belt", "express_loader_tech" },
+	effects = {
+		{
+			type = "unlock-recipe",
+			recipe = "my-turbo-loader"
+		}
+	},
+	unit = {
+		count = 500,
+		ingredients = {
+			{ "automation-science-pack", 3 },
+			{ "logistic-science-pack",   2 },
+			{ "chemical-science-pack",   2 },
+			{ "production-science-pack", 1 },
+			{"space-science-pack", 1},
+			{"metallurgic-science-pack", 2}
+		},
+		time = 45
+	},
+	order = "c-a"
+}
+
+data:extend { loader_tech, fast_loader_tech, express_loader_tech, turbo_loader_tech }
