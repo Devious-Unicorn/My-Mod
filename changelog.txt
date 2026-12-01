@@ -10,3 +10,16 @@ Date: 2026-11-17
 
   Features:
     - Added feature that blocks overriding filtered toolbar slots
+---------------------------------------------------------------------------------------------------
+Version: 0.0.3
+Date: 2026-12-1
+
+  Features:
+    - Added survival-friendly loader entity
+    - Added a quicksave button for when you don't feel like menuing for ages to save your game
+  Minor changes:
+    - Loaders now respect insert load limits so they don't overfill buildings
+  Bugfixes:
+    - Fixed issue where clicking on a quickbar slot with an item in the player's cursor didn't switch the cursor to the item in the quickbar slot interacted with
+  TODO:
+    - Need to add upgrade and downgrade functionality to loaders

@@ -59,6 +59,33 @@ local function cache_quickbar(player)
 	storage.quickbar_cache[player.index] = cache
 end
 
+local function set_player_cursor_to_quickbar(player, slot)
+	-- Get the item in the slot being checked
+	local filter = player.get_quick_bar_slot(slot)
+	-- If there is no item in the quickbar slot to set the cursor to then return
+	if not filter or not filter.name then
+		return
+	end
+
+	player.cursor_stack.clear()
+
+	local item = {name = filter.name, quality = filter.quality}
+
+	local player_inventory = player.get_main_inventory()
+	if player_inventory then
+		local stack = player_inventory.find_item_stack(item)
+		-- check if the item being put into the cursor is in the player's inventory
+		if stack and player.cursor_stack then
+			-- if it is, swap it into the player's cursor
+			player.cursor_stack.swap_stack(stack)
+			return
+		end
+	end
+
+	-- if the player doesn't have the item in the quickbar filter in their inventory set the cursor to that item's ghost
+	player.cursor_ghost = item
+end
+
 script.on_init(function()
 	for _, player in pairs(game.players) do
 		cache_quickbar(player)
@@ -94,11 +121,13 @@ script.on_event(defines.events.on_player_set_quick_bar_slot, function(event)
 	for i = 1, TOTAL_SLOTS do
 		local old_slot = old_cache[i]
 		local new_slot = read_slot(player, i)
-
+		
+		-- If the currently active slot does not equal the slot just clicked on
 		if not slots_equal(old_slot, new_slot) then
 			if old_slot ~= nil and new_slot ~= nil then
 				-- Slot B was about to be overwritten: restore Slot B
 				write_slot(player, i, old_slot)
+				set_player_cursor_to_quickbar(player, i)
 			elseif old_slot ~= nil and new_slot == nil then
 				if holding then
 					-- Slot A was cleared during a hotbar-to-hotbar switch while holding an item: restore Slot A
