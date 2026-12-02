@@ -32,7 +32,7 @@ loader_entity.structure.back_patch = nil
 loader_entity.filter_count = 5
 loader_entity.respect_insert_limits = true
 loader_entity.next_upgrade = fast_loader_name
-loader_entity.fast_replaceable_group = "my-loader-group"
+loader_entity.fast_replaceable_group = table.deepcopy(data.raw["underground-belt"]["underground-belt"].fast_replaceable_group)
 
 local loader_item = {
 	type = "item",
@@ -79,7 +79,7 @@ fast_loader_entity.structure.front_patch = nil
 fast_loader_entity.structure.back_patch = nil
 fast_loader_entity.filter_count = 5
 fast_loader_entity.respect_insert_limits = true
-fast_loader_entity.fast_replaceable_group = "my-loader-group"
+fast_loader_entity.fast_replaceable_group = table.deepcopy(data.raw["underground-belt"]["underground-belt"].fast_replaceable_group)
 fast_loader_entity.next_upgrade = express_loader_name
 
 local fast_loader_item = {
@@ -129,7 +129,8 @@ express_loader_entity.structure.front_patch = nil
 express_loader_entity.structure.back_patch = nil
 express_loader_entity.filter_count = 5
 express_loader_entity.respect_insert_limits = true
-express_loader_entity.fast_replaceable_group = "my-loader-group"
+express_loader_entity.fast_replaceable_group = table.deepcopy(data.raw["underground-belt"]["underground-belt"]
+.fast_replaceable_group)
 express_loader_entity.next_upgrade = turbo_loader_name
 
 local express_loader_item = {
@@ -183,7 +184,7 @@ turbo_loader_entity.structure.front_patch = nil
 turbo_loader_entity.structure.back_patch = nil
 turbo_loader_entity.filter_count = 5
 turbo_loader_entity.respect_insert_limits = true
-turbo_loader_entity.fast_replaceable_group = "my-loader-group"
+turbo_loader_entity.fast_replaceable_group = table.deepcopy(data.raw["underground-belt"]["underground-belt"].fast_replaceable_group)
 
 local turbo_loader_item = {
 	type = "item",
