@@ -162,7 +162,6 @@ local express_loader_recipe = {
 	}
 }
 
--- TODO: add turbo loaders
 local turbo_loader_entity = table.deepcopy(data.raw["loader-1x1"]["loader-1x1"])
 turbo_loader_entity.name = turbo_loader_name
 turbo_loader_entity.icon = "__My-Mod__/graphics/icon/turbo-loader.png"
