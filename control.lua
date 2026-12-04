@@ -67,7 +67,7 @@ local function set_player_cursor_to_quickbar(player, slot)
 		return
 	end
 
-	player.cursor_stack.clear()
+	player.clear_cursor()
 
 	local item = {name = filter.name, quality = filter.quality}
 
