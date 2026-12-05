@@ -2,33 +2,28 @@ name: Bug Report
 description: File a bug report.
 title: "[Bug]: "
 labels: ["bug"]
-type: ["bug"]
+type: Bug
 assignees:
   - Devious-Unicorn
-type: bug
 body:
   - type: markdown
     attributes:
       value: |
         Thanks for taking the time to fill out this bug report!
-  - type: input
-    
   - type: textarea
     id: what-happened
     attributes:
       label: What happened?
       description: Also tell us, what did you expect to happen?
       placeholder: Tell us what you see!
-      value: ""
     validations:
       required: true
   - type: textarea
     id: how-to-reproduce
     attributes:
-      label: How to reproduce this bug.
+      label: How to reproduce this bug
       description: How did you do it?
       placeholder: Instructions here!
-      value: ""
     validations:
       required: true
   - type: dropdown
@@ -44,7 +39,7 @@ body:
     validations:
       required: true
   - type: dropdown
-    id: OS
+    id: os
     attributes:
       label: What Operating System are you using?
       multiple: true
@@ -53,18 +48,18 @@ body:
         - Mac OS
         - Linux (Wine)
         - Linux (Proton)
-      validations:
-        required: false
+    validations:
+      required: false
   - type: textarea
     id: logs
     attributes:
       label: Relevant log output
       description: Please copy and paste any relevant log output. This will be automatically formatted into code, so no need for backticks.
       render: shell
-  - type: upload
+  - type: textarea
     id: screenshots
     attributes:
-      label: Upload screenshots
-      description: If applicable, add screenshots to help explain your problem.
+      label: Screenshots
+      description: Drag and drop screenshots here to help explain your problem.
     validations:
       required: false
