@@ -5,5 +5,3 @@ A mod I am writing for Factorio. It will be spaghetti AuDHD as I add things when
 # [Features](Features.md)
 
 [How to install this mod if you are not using the mod portal](how-to-install.md)
-
-[Issue Template](Issue-Template.md)
