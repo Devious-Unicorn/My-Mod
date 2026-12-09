@@ -1,6 +1,6 @@
 local woodSmelting = {
 	type = "recipe",
-	name = "Wood-Smelting",
+	name = "wood-smelting",
 	category = "smelting",
 	icon = "__My-Mod__/graphics/icon/Wood Smelting.png",
 	ingredients = { { type = "item", name = "wood", amount = 5 } },

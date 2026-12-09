@@ -153,17 +153,12 @@ end)
 script.on_event("my-quicksave-trigger", function(event)
 	storage.slot = storage.slot or 1
 	-- TODO: add UI popup to choose save name
-	local save_name = "_quicksave-" .. storage.slot
+	local save_name = "quicksave-" .. storage.slot
 
 	if game.is_multiplayer() then
 		game.server_save(save_name)
 	else
 		game.auto_save(save_name)
-	end
-
-	local player = game.get_player(event.player_index)
-	if player then
-		player.print("Quicksaved to _autosave" .. save_name)
 	end
 
 	storage.slot = (storage.slot % MAX_SLOTS) + 1
