@@ -1,7 +1,7 @@
 local woodSmelting = {
 	type = "recipe",
 	name = "wood-smelting",
-	category = "smelting",
+	categories = { "smelting" },
 	icon = "__My-Mod__/graphics/icon/Wood Smelting.png",
 	ingredients = { { type = "item", name = "wood", amount = 5 } },
 	results = { { type = "item", name = "coal", amount = 2 } }
@@ -146,7 +146,7 @@ local express_loader_item = {
 
 local express_loader_recipe = {
 	type = "recipe",
-	category = "crafting-with-fluid",
+	categories = { "crafting-with-fluid" },
 	name = express_loader_name,
 	enabled = false,
 	ingredients = {
@@ -198,7 +198,7 @@ local turbo_loader_item = {
 
 local turbo_loader_recipe = {
 	type = "recipe",
-	category = "metallurgy",
+	categories = { "metallurgy" },
 	name = turbo_loader_name,
 	enabled = false,
 	ingredients = {
