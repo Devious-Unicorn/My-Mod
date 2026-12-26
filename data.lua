@@ -98,8 +98,8 @@ local fast_loader_recipe = {
 	name = fast_loader_name,
 	enabled = false,
 	ingredients = {
-		{ type = "item", name = "iron-plate",          amount = 15 },
-		{ type = "item", name = "electronic-circuit",  amount = 25 },
+		{ type = "item", name = "iron-plate",          amount = 10 },
+		{ type = "item", name = "electronic-circuit",  amount = 5 },
 		{ type = "item", name = "steel-plate",         amount = 5 },
 		{ type = "item", name = "fast-transport-belt", amount = 5 }
 	},
