@@ -4,6 +4,6 @@
     - It should have the following structure:
     - Mods\
         \- My-Mod_{version #} (ex. My-Mod_0.0.3)\
-            \- control.lua\
-            \- data-final-fixes.lua\
-            \-etc . . .
+            &emsp;\- control.lua\
+            &emsp;\- data-final-fixes.lua\
+            &emsp;\-etc . . .
