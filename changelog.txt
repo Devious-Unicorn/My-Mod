@@ -19,3 +19,11 @@ Date: 2026-12-1
     - Added a quicksave button for when you don't feel like menuing for ages to save your game
   Bugfixes:
     - Fixed issue where clicking on a quickbar slot with an item in the player's cursor didn't switch the cursor to the item in the quickbar slot interacted with
+---------------------------------------------------------------------------------------------------
+Version: 0.0.4
+Date: 2026-12-25
+
+  Features:
+    - Updated for 2.1.28
+  Modding:
+    - Restructured mod filesystem to avoid cluttered data.lua
